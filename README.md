@@ -3,11 +3,11 @@
 Proyek Akhir (UAS) Mata Kuliah **Basis Data** — Program Studi Informatika, Universitas Ubudiyah Indonesia (UUI).
 
 ## Tim Kelompok 3
-- **Juraidi** — Ketua / Analis Sistem
-- **Wilda** — Perancang Database (ERD, Kamus Data, Normalisasi 3NF)
-- **Farel** — Pengembang SQL / DBMS (Schema, Data Uji, Query, View, Stored Procedure, Trigger, Index)
+- **M.Juraidi** — Ketua / Analis Sistem
+- **Wilda Rahmi** — Perancang Database (ERD, Kamus Data, Normalisasi 3NF)
+- **Farel Al-falaqi** — Pengembang SQL / DBMS (Schema, Data Uji, Query, View, Stored Procedure, Trigger, Index)
 - **Muhammad Risquna Sukma** — Backend Developer (Laravel 13 + Inertia.js + MySQL)
-- **Ica** — Frontend Developer (Vue 3 + Tailwind CSS) & Penguji
+- **Aissya Rifqia** — Frontend Developer (Vue 3 + Tailwind CSS) & Penguji
 
 ## Tech Stack
 - **Server Lokal:** Laragon (MySQL 8.4+)
